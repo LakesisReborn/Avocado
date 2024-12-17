@@ -165,7 +165,7 @@ De esta manera podemos entrenar modelos como regresiones (lineales o polinómica
 
 Obtenemos
 
-![California Regresión Lineal](modeloRegresiónLinealCalifornia.png)
+![California Regresión Lineal](modeloRegresionLinealCalifornia.png)
 
 Para ello usamos
 
@@ -240,15 +240,10 @@ Para la extrapolación se aplica el mismo modelo pero se extiende las fechas par
 
 Esto muestra que la regresión polinómica no es válida para extrapolar porque fuera del rango de los datos:
 
-El modelo puede volverse inestable y producir predicciones irreales debido al crecimiento exagerado de términos 
-𝑋
-𝑛
-X 
-n
- .
+El modelo puede volverse inestable y producir predicciones irreales debido al crecimiento exagerado de términos.
 El sobreajuste amplifica errores y ruido, afectando la generalización.
 Los coeficientes grandes y la naturaleza oscilante de polinomios de grados altos generan comportamientos extremos y poco realistas.
-Es mejor usar la regresión polinómica solo para interpolación y optar por modelos más simples o robustos para extrapolar.
+Es mejor usar la regresión polinómica solo para interpolación y optar por  otros modelos para extrapolar.
 
 
 

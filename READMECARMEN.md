@@ -3,14 +3,6 @@
 ### Razieh GHAHARTARS
 ### Carmen RAMÍREZ
 
-#### INDICE PROYECTO
-
-## P
-
-### avocado-eda
-
-
-
 ### regresion lineal
 
 Hemos creado gráficos de dispersión agrupadas por broad regions. 

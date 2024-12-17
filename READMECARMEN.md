@@ -229,6 +229,20 @@ A medida que el grado polinómico aumenta, el modelo mejora su ajuste a los dato
 
 Sin embargo, un grado demasiado alto puede llevar a sobreajuste: el modelo se adapta demasiado a los datos de entrenamiento y pierde capacidad de generalización.
 
+### COMPARACIÓN MÉTRICAS MODELO LINEAL Y POLINÓMICO
+
+Comparando las metricas del modelo lineal sobre california
+
+Analisis Regresión sobre California - RMSE: 0.21, R²: 0.28
+
+Y las mejores métricas del modelo polinómico
+
+Resultados:
+Mejor RMSE en grado 10: 0.1326
+Mejor R2 en grado 10: 0.7054
+
+Vemos que es mejor usar el modelo polinómico al lineal.
+
 
 ## EXTRAPOLACION
 
